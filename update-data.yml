@@ -1,0 +1,61 @@
+name: 更新全國建築師名錄
+on:
+  schedule:
+    - cron: '0 19 * * 0' # 臺灣週一 03:00
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: architect-office-data
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    if: github.ref == 'refs/heads/main'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -v
+      - name: 抓取、整合及驗收
+        run: python -u scripts/fetch_data.py
+      - name: 保留執行報告
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: source-report
+          path: run-report.json
+          if-no-files-found: ignore
+      - name: 僅提交通過驗收的變更
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/architects.json data/meta.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update verified architect directory'
+            git push origin HEAD:main
+          fi
+      - name: 準備網站檔案
+        run: |
+          mkdir -p site/data
+          cp index.html site/
+          cp data/architects.json data/meta.json site/data/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy verified site
+        id: deployment
+        uses: actions/deploy-pages@v4
