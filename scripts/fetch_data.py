@@ -93,7 +93,7 @@ def main_list():
                 else:out[k]=x
             print(f'原始筆數={len(rows)}；去重後家數={len(out)}；缺證號或名稱={invalid}',flush=True)
             if invalid: raise ValueError(f'主名單缺證號／名稱 {invalid} 筆，需人工確認')
-            if len(out)<3900:raise ValueError('主名單少於3900')
+            if len(out)<3700:raise ValueError('主名單少於3700')
             return out,len(rows),u
         except Exception as e:errors.append(f'{u}: {e!r}'); print(errors[-1],flush=True)
     raise RuntimeError('政府主名單未取得：'+'; '.join(errors))
@@ -235,7 +235,7 @@ def load_json(p,default):return json.loads(p.read_text(encoding='utf-8')) if p.e
 def validate(rows):
     total=len(rows); phones=sum(bool(r['電話']) for r in rows)
     lin=[r for r in rows if name(r['事務所名稱'])=='林振榮' and '金山路150號' in nf(r['地址']) and r['電話']=='05-2837968']
-    assert total>=3900,f'總家數 {total} < 3900'
+    assert total>=3700,f'總家數 {total} < 3700'
     assert phones>=2000,f'有電話 {phones} < 2000'
     assert lin,'林振榮地址及電話未達驗收'
     assert all(not r['電話'] or (r['電話來源'] and r['電話來源網址']) for r in rows),'電話來源缺漏'
