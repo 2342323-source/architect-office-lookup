@@ -1,1 +1,439 @@
-{"status":"pending","updated":null,"raw":null,"total":null,"phones":null,"coverage":null,"cities":{},"sources":[],"note":"尚未取得並驗收全國資料；此檔非樣本，不可視為正式資料。"}
+{
+  "status": "ready",
+  "updated": "2026-12-17T09:06:09.417259+08:00",
+  "raw": 3813,
+  "total": 3813,
+  "phones": 2827,
+  "coverage": 74.14,
+  "cities": {
+    "臺北市": {
+      "總家數": 1357,
+      "有電話": 812,
+      "涵蓋率": 59.84
+    },
+    "新北市": {
+      "總家數": 464,
+      "有電話": 330,
+      "涵蓋率": 71.12
+    },
+    "桃園市": {
+      "總家數": 101,
+      "有電話": 92,
+      "涵蓋率": 91.09
+    },
+    "臺中市": {
+      "總家數": 601,
+      "有電話": 517,
+      "涵蓋率": 86.02
+    },
+    "臺南市": {
+      "總家數": 231,
+      "有電話": 211,
+      "涵蓋率": 91.34
+    },
+    "高雄市": {
+      "總家數": 352,
+      "有電話": 287,
+      "涵蓋率": 81.53
+    },
+    "基隆市": {
+      "總家數": 21,
+      "有電話": 18,
+      "涵蓋率": 85.71
+    },
+    "新竹市": {
+      "總家數": 58,
+      "有電話": 52,
+      "涵蓋率": 89.66
+    },
+    "嘉義市": {
+      "總家數": 46,
+      "有電話": 46,
+      "涵蓋率": 100.0
+    },
+    "新竹縣": {
+      "總家數": 39,
+      "有電話": 34,
+      "涵蓋率": 87.18
+    },
+    "苗栗縣": {
+      "總家數": 37,
+      "有電話": 30,
+      "涵蓋率": 81.08
+    },
+    "彰化縣": {
+      "總家數": 66,
+      "有電話": 47,
+      "涵蓋率": 71.21
+    },
+    "南投縣": {
+      "總家數": 46,
+      "有電話": 41,
+      "涵蓋率": 89.13
+    },
+    "雲林縣": {
+      "總家數": 44,
+      "有電話": 39,
+      "涵蓋率": 88.64
+    },
+    "嘉義縣": {
+      "總家數": 17,
+      "有電話": 14,
+      "涵蓋率": 82.35
+    },
+    "屏東縣": {
+      "總家數": 38,
+      "有電話": 36,
+      "涵蓋率": 94.74
+    },
+    "宜蘭縣": {
+      "總家數": 68,
+      "有電話": 64,
+      "涵蓋率": 94.12
+    },
+    "花蓮縣": {
+      "總家數": 35,
+      "有電話": 31,
+      "涵蓋率": 88.57
+    },
+    "臺東縣": {
+      "總家數": 14,
+      "有電話": 12,
+      "涵蓋率": 85.71
+    },
+    "澎湖縣": {
+      "總家數": 0,
+      "有電話": 0,
+      "涵蓋率": null
+    },
+    "金門縣": {
+      "總家數": 4,
+      "有電話": 4,
+      "涵蓋率": 100.0
+    },
+    "連江縣": {
+      "總家數": 0,
+      "有電話": 0,
+      "涵蓋率": null
+    },
+    "未辨識": {
+      "總家數": 174,
+      "有電話": 110,
+      "涵蓋率": 63.22
+    }
+  },
+  "government_url": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/6B5F6233-BF03-496C-8F9A-4C6E5C5DA9DC/resource/730A1DE8-94E1-4B45-8DD1-65B73B5EC09A/download",
+  "sources": [
+    {
+      "id": "guild-臺北市",
+      "name": "臺北市建築師公會會員名錄",
+      "city": "臺北市",
+      "url": "https://www.arch.org.tw/",
+      "mode": "discovery",
+      "priority": 1,
+      "status": "部分／失敗",
+      "fetched": 0,
+      "matched": 0,
+      "errors": [
+        "未取得可解析公開電話名錄；可能需登入、JS、表單或尚未公開"
+      ]
+    },
+    {
+      "id": "guild-新北市",
+      "name": "新北市建築師公會會員名錄",
+      "city": "新北市",
+      "url": "https://www.ntcaa.org.tw/Services/",
+      "mode": "discovery",
+      "priority": 1,
+      "status": "部分／失敗",
+      "fetched": 0,
+      "matched": 0,
+      "errors": [
+        "未取得可解析公開電話名錄；可能需登入、JS、表單或尚未公開"
+      ]
+    },
+    {
+      "id": "guild-桃園市",
+      "name": "桃園市建築師公會會員名錄",
+      "city": "桃園市",
+      "url": "https://old.tyaa.org.tw/",
+      "mode": "discovery",
+      "priority": 1,
+      "status": "部分／失敗",
+      "fetched": 0,
+      "matched": 0,
+      "errors": [
+        "未取得可解析公開電話名錄；可能需登入、JS、表單或尚未公開"
+      ]
+    },
+    {
+      "id": "guild-臺中市",
+      "name": "臺中市建築師公會會員名錄",
+      "city": "臺中市",
+      "url": "https://www.tccarch.org.tw/",
+      "mode": "discovery",
+      "priority": 1,
+      "status": "部分／失敗",
+      "fetched": 0,
+      "matched": 0,
+      "errors": [
+        "未取得可解析公開電話名錄；可能需登入、JS、表單或尚未公開"
+      ]
+    },
+    {
+      "id": "guild-臺南市",
+      "name": "臺南市建築師公會會員名錄",
+      "city": "臺南市",
+      "url": "https://www.tnaa.org.tw/Service/Members",
+      "mode": "directory",
+      "priority": 1,
+      "status": "部分／失敗",
+      "fetched": 0,
+      "matched": 0,
+      "errors": [
+        "未取得可解析公開電話名錄；可能需登入、JS、表單或尚未公開"
+      ]
+    },
+    {
+      "id": "guild-高雄市",
+      "name": "高雄市建築師公會會員名錄",
+      "city": "高雄市",
+      "url": "https://www.kaa.org.tw/account_list.php",
+      "mode": "directory",
+      "priority": 1,
+      "status": "已取得（未保證完整）",
+      "fetched": 13,
+      "matched": 0,
+      "errors": []
+    },
+    {
+      "id": "guild-基隆市",
+      "name": "基隆市建築師公會會員名錄",
+      "city": "基隆市",
+      "url": "https://www.archkeelung.org/",
+      "mode": "discovery",
+      "priority": 1,
+      "status": "部分／失敗",
+      "fetched": 0,
+      "matched": 0,
+      "errors": [
+        "未取得可解析公開電話名錄；可能需登入、JS、表單或尚未公開"
+      ]
+    },
+    {
+      "id": "guild-新竹市",
+      "name": "新竹市建築師公會會員名錄",
+      "city": "新竹市",
+      "url": "https://haa-archi.org.tw/member_search.php",
+      "mode": "directory",
+      "priority": 1,
+      "status": "已取得（未保證完整）",
+      "fetched": 65,
+      "matched": 0,
+      "errors": []
+    },
+    {
+      "id": "guild-嘉義市",
+      "name": "嘉義市建築師公會會員名錄",
+      "city": "嘉義市",
+      "url": "https://www.ccaa.org.tw/",
+      "mode": "discovery",
+      "priority": 1,
+      "status": "部分／失敗",
+      "fetched": 0,
+      "matched": 0,
+      "errors": [
+        "未取得可解析公開電話名錄；可能需登入、JS、表單或尚未公開"
+      ]
+    },
+    {
+      "id": "guild-新竹縣",
+      "name": "新竹縣建築師公會會員名錄",
+      "city": "新竹縣",
+      "url": "https://hccarch.org.tw/",
+      "mode": "discovery",
+      "priority": 1,
+      "status": "部分／失敗",
+      "fetched": 0,
+      "matched": 0,
+      "errors": [
+        "未取得可解析公開電話名錄；可能需登入、JS、表單或尚未公開"
+      ]
+    },
+    {
+      "id": "guild-苗栗縣",
+      "name": "苗栗縣建築師公會會員名錄",
+      "city": "苗栗縣",
+      "url": "https://mlaa.org.tw/architects/",
+      "mode": "directory",
+      "priority": 1,
+      "status": "已取得（未保證完整）",
+      "fetched": 12,
+      "matched": 10,
+      "errors": []
+    },
+    {
+      "id": "guild-彰化縣",
+      "name": "彰化縣建築師公會會員名錄",
+      "city": "彰化縣",
+      "url": "https://www.charch.org.tw/",
+      "mode": "discovery",
+      "priority": 1,
+      "status": "部分／失敗",
+      "fetched": 0,
+      "matched": 0,
+      "errors": [
+        "未取得可解析公開電話名錄；可能需登入、JS、表單或尚未公開"
+      ]
+    },
+    {
+      "id": "guild-南投縣",
+      "name": "南投縣建築師公會會員名錄",
+      "city": "南投縣",
+      "url": "https://www.ntaa.org.tw/",
+      "mode": "discovery",
+      "priority": 1,
+      "status": "部分／失敗",
+      "fetched": 0,
+      "matched": 0,
+      "errors": [
+        "未取得可解析公開電話名錄；可能需登入、JS、表單或尚未公開"
+      ]
+    },
+    {
+      "id": "guild-雲林縣",
+      "name": "雲林縣建築師公會會員名錄",
+      "city": "雲林縣",
+      "url": "https://www.yunlinarch.org.tw/",
+      "mode": "discovery",
+      "priority": 1,
+      "status": "部分／失敗",
+      "fetched": 0,
+      "matched": 0,
+      "errors": [
+        "https://www.yunlinarch.org.tw/: SSLError(MaxRetryError('HTTPSConnectionPool(host=\\'www.yunlinarch.org.tw\\', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for \\'www.yunlinarch.org.tw\\'. (_ssl.c:1011)\")))'))",
+        "未取得可解析公開電話名錄；可能需登入、JS、表單或尚未公開"
+      ]
+    },
+    {
+      "id": "guild-嘉義縣",
+      "name": "嘉義縣建築師公會會員名錄",
+      "city": "嘉義縣",
+      "url": "https://chiayi-caa.org.tw/member.aspx",
+      "mode": "directory",
+      "priority": 1,
+      "status": "已取得（未保證完整）",
+      "fetched": 20,
+      "matched": 2,
+      "errors": []
+    },
+    {
+      "id": "guild-屏東縣",
+      "name": "屏東縣建築師公會會員名錄",
+      "city": "屏東縣",
+      "url": "https://www.pcaa.org.tw/index.php?information_id=35&route=information%2Finformation",
+      "mode": "directory",
+      "priority": 1,
+      "status": "已取得（未保證完整）",
+      "fetched": 50,
+      "matched": 33,
+      "errors": []
+    },
+    {
+      "id": "guild-宜蘭縣",
+      "name": "宜蘭縣建築師公會會員名錄",
+      "city": "宜蘭縣",
+      "url": "https://www.yilan-archi.org.tw/memberInfo.php",
+      "mode": "directory",
+      "priority": 1,
+      "status": "部分／失敗",
+      "fetched": 0,
+      "matched": 0,
+      "errors": [
+        "未取得可解析公開電話名錄；可能需登入、JS、表單或尚未公開"
+      ]
+    },
+    {
+      "id": "guild-花蓮縣",
+      "name": "花蓮縣建築師公會會員名錄",
+      "city": "花蓮縣",
+      "url": "https://www.hcaa.org.tw/",
+      "mode": "discovery",
+      "priority": 1,
+      "status": "部分／失敗",
+      "fetched": 0,
+      "matched": 0,
+      "errors": [
+        "未取得可解析公開電話名錄；可能需登入、JS、表單或尚未公開"
+      ]
+    },
+    {
+      "id": "guild-臺東縣",
+      "name": "臺東縣建築師公會會員名錄",
+      "city": "臺東縣",
+      "url": null,
+      "mode": "unlocated",
+      "priority": 1,
+      "status": "部分／失敗",
+      "fetched": 0,
+      "matched": 0,
+      "errors": [
+        "尚未找到公開官網名錄"
+      ]
+    },
+    {
+      "id": "guild-澎湖縣",
+      "name": "澎湖縣建築師公會會員名錄",
+      "city": "澎湖縣",
+      "url": "https://www.paa.org.tw/directory",
+      "mode": "directory",
+      "priority": 1,
+      "status": "部分／失敗",
+      "fetched": 0,
+      "matched": 0,
+      "errors": [
+        "未取得可解析公開電話名錄；可能需登入、JS、表單或尚未公開"
+      ]
+    },
+    {
+      "id": "guild-金門縣／連江縣",
+      "name": "福建金門馬祖地區建築師公會會員名錄",
+      "city": "金門縣／連江縣",
+      "url": "https://www.fjaa.org/",
+      "mode": "discovery",
+      "priority": 1,
+      "status": "部分／失敗",
+      "fetched": 0,
+      "matched": 0,
+      "errors": [
+        "未取得可解析公開電話名錄；可能需登入、JS、表單或尚未公開"
+      ]
+    },
+    {
+      "id": "888",
+      "name": "888 營建互聯網",
+      "city": "全國",
+      "url": "https://www.888civil.com/vendor/search/建築師/1",
+      "mode": "vendor",
+      "priority": 2,
+      "status": "部分／失敗",
+      "fetched": 2889,
+      "matched": 837,
+      "errors": [
+        "無法解析廠商列 https://www.888civil.com/vendor/search/建築師/102"
+      ]
+    },
+    {
+      "id": "uro",
+      "name": "臺北市都市更新處整建維護專業建築師諮詢名冊",
+      "city": "北北基桃",
+      "url": "https://uro.gov.taipei/News_Content.aspx?n=9CAC69257CFAC70E&s=3D1C3C3D8BA45985&sms=1635F69C7777535B",
+      "mode": "attachments",
+      "priority": 3,
+      "status": "已取得（未保證完整）",
+      "fetched": 83,
+      "matched": 22,
+      "errors": []
+    }
+  ]
+}
