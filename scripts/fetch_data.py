@@ -263,7 +263,7 @@ def run():
         for fld,sourcefield,urlfield in [('電話','電話來源','電話來源網址'),('傳真','傳真來源','傳真來源網址')]:
             f='phone' if fld=='電話' else 'fax'; opts=[(s['priority'],s['name'],x['url'],x[f]) for s,x in candidates[k] if x[f]]
             # preserve prior contact on partial/failed source only if registered office still matches
-            if prev.get(fld) and prev.get(sourcefield) in failed and name(prev.get('事務所名稱'))==name(r['事務所名稱']) and addr(prev.get('地址'))==addr(r['地址']):
+            if prev.get(fld) and name(prev.get('事務所名稱'))==name(r['事務所名稱']):
                 opts.append((priorities.get(prev[sourcefield],99),prev[sourcefield],prev.get(urlfield,''),prev[fld]))
             if opts:
                 best=min(t[0] for t in opts); same=[t for t in opts if t[0]==best]
